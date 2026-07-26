@@ -3,7 +3,7 @@
 A four-step causal analysis with [DoWhy](https://github.com/py-why/dowhy), and what happens when its
 assumptions break.
 
-**Siar Noorzai** — Fachbereich MND, Technische Hochschule Mittelhessen (THM Gießen)
+**Siar Noorzai** — Fachbereich MND, Technische Hochschule Mittelhessen
 `siar.noorzai@mnd.thm.de`
 
 ---
