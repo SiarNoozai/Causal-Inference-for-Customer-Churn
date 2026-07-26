@@ -1,0 +1,4 @@
+refuter,original_effect,new_effect,p_value,passed
+Add a random common cause,-0.0809,-0.0809,0.88,True
+Replace treatment with a placebo,-0.0809,0.0005,0.9,True
+Re-estimate on an 80% subset,-0.0809,-0.0807,0.96,True
